@@ -1,3 +1,5 @@
+const { createElement } = require("react")
+
 function escalarJogador() { 
     const jogadorSection = document.getElementById('jogador-escala') 
     const h3 = document.createElement('h3') 
@@ -10,6 +12,10 @@ function escalarJogador() {
     jogadorSection.appendChild(p)
 }
 
-function confirmarSelecao() { 
-    alert("Seleção confirmada!")
+function removerJogador() {
+    const jogadorSection = document.getElementById('jogador-escala')
+    
+    const camisaNumero = prompt("Digite o número da camisa do jogador que deseja remover:");
+    jogadorSection.removeChild(camisaNumero[camisaNumero.length - 1]);
 }
+
